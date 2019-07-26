@@ -3,7 +3,7 @@
 ### Contorno:
 
 - Introducciones
-- Princlpes de Programmacion
+- [Princlpes de Programmacion](https://github.com/jesmith14/DatosProfundos/wiki/Princlpes-de-Programmacion)
 - Taller de Python
   - Camino Fácil
   - Camino Medio
