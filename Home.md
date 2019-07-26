@@ -1,5 +1,9 @@
 ## Bienvenidos a la DatosProfundos wiki!
 
+_The spanish translations are from google translate, so there are almost certainly errors. If you have a spanish fix for us please let us know and we will update the documentation. The gringos need your help. Thank you!_
+
+_Las traducciones al español son del traductor de google, por lo que casi con seguridad hay errores. Si tiene una solución en español para nosotros, háganoslo saber y actualizaremos la documentación. Los gringos necesitan tu ayuda. ¡Gracias!_
+
 ### Contorno:
 
 - Introducciones
