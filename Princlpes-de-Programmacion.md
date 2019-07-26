@@ -2,9 +2,7 @@
 
 A database is a way to store data permanently. All of your cloud services, WhatsApp, Facebook, Google, use databases to manage and track your data. Two important capabilities of databases are:
 
-Atomicity - Changes to data occur all the way or not at all. For example
-
-If we wanted to change the name "Wesley" to "Wes Smith", it would never stop writing new data halfway through. It will either change the name in the database to "Wes Smith", or it will stay "Wesley".
+Atomicity - Changes to data must occur completely. For example if we wanted to change the name "Wesley" to "Wes Smith", it would never stop writing new data halfway through. It will either change the name in the database to "Wes Smith", or it will stay "Wesley".
 
 Consistency - The data will always have a predictable format.
 
@@ -15,6 +13,16 @@ Popular Databases are
 - MySQL
 - Redis
 - MongoDB (my personal favorite)
+
+
+***
+
+### Databases
+
+Una base de datos es una forma de almacenar datos de forma permanente. Todos sus servicios en la nube, WhatsApp, Facebook, Google, utilizan bases de datos para administrar y rastrear sus datos. Dos capacidades importantes de las bases de datos son
+
+
+Los cambios en los datos deben ocurrir por completo. Por ejemplo, si quisiéramos cambiar el nombre "Wesley" a "Wes Smith", nunca dejaría de escribir nuevos datos a la mitad. Cambiará el nombre en la base de datos a "Wes Smith", o se quedará "Wesley".
 
 ### Algorithms
 
