@@ -8,7 +8,7 @@ _Las traducciones al español son del traductor de google, por lo que casi con s
 
 - Introducciones
 - [Princlpes de Programmacion](https://github.com/jesmith14/DatosProfundos/wiki/Princlpes-de-Programmacion)
-- [Taller de Python](https://github.com/jesmith14/DatosProfundos/wiki/Princlpes-de-Programmacion)
+- [Taller de Python](https://github.com/jesmith14/DatosProfundos/wiki/Taller-de-Python---F%C3%A1cil)
 - Crimen, Corrupción, y Historias con Datos
 - Taller de Datos Abiertos
   - Camino Fácil
