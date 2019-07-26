@@ -8,11 +8,11 @@ Tip: You may want to use google chromes translate feature to change codecademy t
 2. Create an account
 3. Select the Python 2 Course
 4. Complete the following lessons:
-  - [Python Syntax](https://www.codecademy.com/courses/learn-python/lessons/python-syntax/resume)
-  - [Strings & Console Output](https://www.codecademy.com/courses/learn-python/lessons/strings--console-output/resume)
-  - [Conditionals & Control Flow](https://www.codecademy.com/courses/learn-python/lessons/conditionals--control-flow/resume)
-  - [Functions](https://www.codecademy.com/courses/learn-python/lessons/python-functions/resume)
-  - [Loops](https://www.codecademy.com/courses/learn-python/lessons/python-2-loops/resume)
+  - [Python Syntax](https://www.codecademy.com/courses/learn-python/lessons/python-syntax/)
+  - [Strings & Console Output](https://www.codecademy.com/courses/learn-python/lessons/strings--console-output/)
+  - [Conditionals & Control Flow](https://www.codecademy.com/courses/learn-python/lessons/conditionals--control-flow/)
+  - [Functions](https://www.codecademy.com/courses/learn-python/lessons/python-functions/)
+  - [Loops](https://www.codecademy.com/courses/learn-python/lessons/python-2-loops/)
 
 Congratulations! You've finished the easy track. If you finish early feel free to move on to the next path.
   
