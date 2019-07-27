@@ -1,0 +1,6 @@
+[Repl](https://repl.it/)
+[Python](https://www.python.org/)
+[Jupyter Notebooks](https://jupyter.org/)
+[Code Academy](https://www.codecademy.com/)
+[Free Code Camp](https://www.freecodecamp.org/)
+[What is Code](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/)
