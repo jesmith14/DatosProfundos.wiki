@@ -1,5 +1,7 @@
 This assignment will use data from the open data cali platform.
 
+If you need help, please add yourself to the [queue](https://caliqueue.herokuapp.com).
+
 You need to count the number of tourists from each country.
 
 1. Go to [https://repl.it/](https://repl.it/)
@@ -32,6 +34,8 @@ To check your answer:
 ***
 
 Esta asignación utilizará los datos de la plataforma de datos abiertos.
+
+Si necesita ayuda, por favor agréguese a la [queue](https://caliqueue.herokuapp.com).
 
 Es necesario contar el número de turistas de cada país.
 
