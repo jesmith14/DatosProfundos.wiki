@@ -4,6 +4,10 @@ _The spanish translations are from google translate, so there are almost certain
 
 _Las traducciones al español son del traductor de google, por lo que casi con seguridad hay errores. Si tiene una solución en español para nosotros, háganoslo saber y actualizaremos la documentación. Los gringos necesitan tu ayuda. ¡Gracias!_
 
+[Diapositivas de Presentación](https://docs.google.com/presentation/d/1xLJCF52wSZN8iAlNn48RdKugP5cGY3lN0bcrMD_skmM/edit?usp=sharing)
+
+[Traducción de Presentación en Español](https://docs.google.com/document/d/1mUnGV1T5gLfMCydVw7pt9c8C-PXdWdWrdnRhse5xsRs/edit?usp=sharing)
+
 ### Contorno:
 
 - Introducciones
