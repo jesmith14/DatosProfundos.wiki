@@ -1,6 +1,6 @@
 This path will test your flow control skills in python.
 
-If you need help, please add yourself to the [queue].
+If you need help, please add yourself to the [queue](https://caliqueue.herokuapp.com).
 
 This path will use repl.it for coding. Repl is a free service that allows you to run a programming instance without needing to install anything on your computer. I highly recommend playing around with it after this workshop.
 
@@ -25,7 +25,7 @@ You can find one possible solution here: [https://repl.it/@wesleysmith/hailstone
 
 Este camino pondrá a prueba tus habilidades de control de flujo en python.
 
-Si necesita ayuda, por favor agréguese a la [queue]
+Si necesita ayuda, por favor agréguese a la [queue](https://caliqueue.herokuapp.com)
 
 Esta ruta utilizará repl.it para la codificación. Repl es un servicio gratuito que le permite ejecutar una instancia de programación sin necesidad de instalar nada en su computadora. Recomiendo encarecidamente jugar con él después de este taller.
 
