@@ -10,7 +10,7 @@ _Las traducciones al español son del traductor de google, por lo que casi con s
 - [Princlpes de Programmacion](https://github.com/jesmith14/DatosProfundos/wiki/Princlpes-de-Programmacion)
 - Taller de Python
   - [Camino Fácil](https://github.com/jesmith14/DatosProfundos/wiki/Taller-de-Python---F%C3%A1cil)
-  - Camino Medio
+  - [Camino Medio](https://github.com/jesmith14/DatosProfundos/wiki/Camino-Medio)
   - Camino Difícil
   - Camino Muy Difícil
 - Crimen, Corrupción, y Historias con Datos
