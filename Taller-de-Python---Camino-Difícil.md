@@ -11,7 +11,7 @@ You need to count the number of tourists from each country.
 import json
 
 with open("tourists.json", "r") as read_file:
-  data = json.load(read_file)
+  tourists = json.load(read_file)["data"]
 ```
 
 4. Then create a new file called tourists.json and paste in the data from [100 tourists](https://github.com/jesmith14/DatosProfundos/wiki/Cali-Tourists-JSON)
