@@ -28,3 +28,35 @@ To check your answer:
 ```
 
 [Here is the solution in code.](https://repl.it/@wesleysmith/countpaiz)
+
+***
+
+Esta asignación utilizará los datos de la plataforma de datos abiertos.
+
+Es necesario contar el número de turistas de cada país.
+
+1. Ir [https://repl.it/](https://repl.it/)
+  - No necesitas crear una cuenta, pero puedes si quieres
+2. Haga clic en el botón 'crear nueva respuesta' en la parte superior derecha y seleccione 'Python'
+3. En su archivo main.js pegue el siguiente código:
+
+```
+import json
+
+with open("tourists.json", "r") as read_file:
+  tourists = json.load(read_file)["data"]
+```
+
+4. Luego cree un nuevo archivo llamado tourist.json y pegue los datos de [100 turistas](https://github.com/jesmith14/DatosProfundos/wiki/Cali-Tourists-JSON)
+
+Filtre a través de los datos para descubrir cómo las personas de cada país en nuestro conjunto de datos han visitado cali.
+
+Para comprobar su respuesta:
+
+```
+{'Croacia': 2, 'Estados Unidos': 6, 'Holanda': 1, 'Colombia': 38, 'Taiwan': 1, 'Perú': 4, 'Argentina': 12, 'Francia': 6, 'México': 4, 'España': 7, 'Ecuador': 3, 'Alemania': 7, 'Italia':2, 'Suiza': 1, 'Chile': 2, 'Brasil': 1, 'Inglaterra': 2, 'Portugal': 1}
+```
+
+** Sugerencia ** probablemente querrá usar un [diccionario](https://www.w3schools.com/python/python_dictionaries.asp) o algo similar.
+
+[Solución.](https://repl.it/@wesleysmith/countpaiz)
