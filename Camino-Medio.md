@@ -44,4 +44,4 @@ Algunos consejos !!!
 - ¿Cómo podemos repetir muchos pasos en python?
 - ¿Cómo podemos depurar el código para que podamos ver dónde pueden estar ocurriendo los errores?
 
-You can find one possible solution here: [https://repl.it/@wesleysmith/hailstone](https://repl.it/@wesleysmith/hailstone) but if you get stuck ask for help before looking at the answer.
+Puedes encontrar una posible solución aquí: [https://repl.it/@wesleysmith/hailstone](https://repl.it/@wesleysmith/hailstone) pero si te quedas atascado pide ayuda antes de mirar la respuesta.
