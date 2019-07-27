@@ -20,3 +20,5 @@ _Las traducciones al español son del traductor de google, por lo que casi con s
 - [Datos Abiertos, Crimen, Corrupción, y Historias con Datos](https://github.com/jesmith14/DatosProfundos/wiki/Datos-Abiertos,-Crimen,-Corrupci%C3%B3n,-y-Historias-Con-Datos)
 - [Taller de Datos Abiertos](https://github.com/jesmith14/DatosProfundos/wiki/Taller-de-Datos-Abiertos)
 - Últimas Palabras
+
+[Recursos](https://github.com/jesmith14/DatosProfundos/wiki/Recursos)
