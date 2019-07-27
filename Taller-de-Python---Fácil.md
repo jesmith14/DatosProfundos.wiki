@@ -1,6 +1,6 @@
 This path will teach you the basics of the python programming language. 
 
-If you need help, please add yourself to the [queue].
+If you need help, please add yourself to the [queue](https://caliqueue.herokuapp.com).
 
 Tip: You may want to use google chromes translate feature to change codecademy to spanish.
 
@@ -20,7 +20,7 @@ Congratulations! You've finished the easy track. If you finish early feel free t
 
 Este camino te enseñará los conceptos básicos del lenguaje de programación Python.
 
-Si necesita ayuda, por favor agréguese a la [queue].
+Si necesita ayuda, por favor agréguese a la [queue](https://caliqueue.herokuapp.com).
 
 Tip: You may want to use google chromes translate feature to change codecademy to spanish.
 
