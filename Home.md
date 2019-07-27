@@ -14,7 +14,7 @@ _Las traducciones al español son del traductor de google, por lo que casi con s
   - [Camino Difícil](https://github.com/jesmith14/DatosProfundos/wiki/Taller-de-Python---Camino-Dif%C3%ADcil)
   - [Camino Muy Difícil](https://github.com/jesmith14/DatosProfundos/wiki/Taller-de-Python---Camino-Muy-Dif%C3%ADcil)
 - Crimen, Corrupción, y Historias con Datos
-- Taller de Datos Abiertos
+- [Taller de Datos Abiertos](http://13.57.239.51:8888/tree)
   - Camino Fácil
   - Camino Medio
   - Camino Difícil
