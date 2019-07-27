@@ -17,6 +17,6 @@ _Las traducciones al español son del traductor de google, por lo que casi con s
   - [Camino Medio](https://github.com/jesmith14/DatosProfundos/wiki/Camino-Medio)
   - [Camino Difícil](https://github.com/jesmith14/DatosProfundos/wiki/Taller-de-Python---Camino-Dif%C3%ADcil)
   - [Camino Muy Difícil](https://github.com/jesmith14/DatosProfundos/wiki/Taller-de-Python---Camino-Muy-Dif%C3%ADcil)
-- Crimen, Corrupción, y Historias con Datos
+- [Datos Abiertos, Crimen, Corrupción, y Historias con Datos](https://github.com/jesmith14/DatosProfundos/wiki/Datos-Abiertos,-Crimen,-Corrupci%C3%B3n,-y-Historias-Con-Datos)
 - [Taller de Datos Abiertos](https://github.com/jesmith14/DatosProfundos/wiki/Taller-de-Datos-Abiertos)
 - Últimas Palabras
