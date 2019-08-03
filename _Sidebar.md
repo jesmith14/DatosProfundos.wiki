@@ -14,5 +14,5 @@
   * [Hard || Difícil](https://github.com/jesmith14/DatosProfundos/wiki/Taller-de-Python---Camino-Dif%C3%ADcil)
   * [Very Hard || Muy Difícil](https://github.com/jesmith14/DatosProfundos/wiki/Taller-de-Python---Camino-Muy-Dif%C3%ADcil)
   * [Cali Tourists JSON](https://github.com/jesmith14/DatosProfundos/wiki/Cali-Tourists-JSON)
-* **Taller de Datos Abiertos**
+* **[Taller de Datos Abiertos](https://github.com/jesmith14/DatosProfundos/wiki/Taller-de-Datos-Abiertos)**
 
