@@ -5,7 +5,7 @@
   * [Resources](https://github.com/jesmith14/DatosProfundos/wiki/Resources)
 * **Español**
   * [Introducción](https://github.com/jesmith14/DatosProfundos/wiki/Introduccion#Español)
-  * [Principios de Programación](https://github.com/jesmith14/DatosProfundos/wiki/Principios-de-Programmación)
+  * [Principios de Programación](https://github.com/jesmith14/DatosProfundos/wiki/Principios-de-Programaci%C3%B3n)
   * [Datos Abiertos, Crimen, Corrupción, y Historias con Datos](https://github.com/jesmith14/DatosProfundos/wiki/Datos-Abiertos)
   * [Recursos](https://github.com/jesmith14/DatosProfundos/wiki/Recursos)
 * **Tutorial**
