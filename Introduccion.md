@@ -25,7 +25,7 @@ If you’d like to connect, reach out!
 # [Español](#Español)
 [Click for English](#English)
 
-Los creadores de DatosProfundos son Jess y Wesley Smith, una hermana y un hermano que programan juntos. Jess pasó unos meses viviendo en Cali, Colombia, y se involucró en proyectos para el Ayuntamiento que utilizaron Data Science para crear un impacto social. Después de ser presentado a la plataforma Open Data en Cali, Jess se dio cuenta del potencial de los datos abiertos y el impacto positivo que podría tener en la ciudad de Cali.
+Los creadores de DatosProfundos son Jess y Wesley Smith, una hermana y un hermano que programan juntos. Jess pasó unos meses viviendo en Cali, Colombia, y se involucró en proyectos para la Alcaldía que utilizaron Data Science para crear un impacto social. Después de ser presentado a la plataforma Open Data en Cali, Jess se dio cuenta del potencial de los datos abiertos y el impacto positivo que podría tener en la ciudad de Cali.
 
 Después de investigar un poco sobre la plataforma y la ciudad, Jess decidió comenzar un programa para ayudar a traer más talento tecnológico a Cali para utilizar datos abiertos y la creciente escena de desarrolladores allí. Wesley, su hermano, se unió a ella en Cali durante unas semanas. Juntos, impartieron un taller en la Cámara de Comercio para enseñar los conceptos básicos de codificación y ciencia de datos para promover la plataforma Open Data a los ciudadanos de Cali.
 
