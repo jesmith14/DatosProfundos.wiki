@@ -1,11 +1,11 @@
 * **English**
   * [Introduction](https://github.com/jesmith14/DatosProfundos/wiki/Introduccion#English)
-  * Principals of Programming
+  * [Principals of Programming](https://github.com/jesmith14/DatosProfundos/wiki/Programming-Principles)
   * Open Data, Crime, Corruption, Stories with Data
   * Resources
 * **Español**
-  * [Introduccion](https://github.com/jesmith14/DatosProfundos/wiki/Introduccion#Espanol)
-  * Principales de Programación
+  * [Introduccion](https://github.com/jesmith14/DatosProfundos/wiki/Introduccion#Español)
+  * [Principios de Programación](https://github.com/jesmith14/DatosProfundos/wiki/Principios-de-Programmacion)
   * Datos Abiertos, Crimen, Corrupción, y Historias con Datos
   * Recursos
 * **Taller de Python**
