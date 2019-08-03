@@ -1,4 +1,4 @@
-# <a href='english'>English</a>
+# [English](#English)
 [Español](https://github.com/jesmith14/DatosProfundos/wiki/Espanol)
 
 The creators of DatosProfundos are Jess and Wesley Smith, a brother and sister who code together. Jess spent a few months living in Cali, Colombia and got involved in projects for the Town Hall that used Data Science to create a social impact. After getting introduced to the Open Data platform in Cali, Jess realized the potential of open data and the positive impact that it could have on the city of Cali.
