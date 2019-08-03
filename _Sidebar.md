@@ -1,10 +1,10 @@
 * **English**
-  * Introduction
+  * [Introduction](https://github.com/jesmith14/DatosProfundos/wiki/Introduccion#English)
   * Principals of Programming
   * Open Data, Crime, Corruption, Stories with Data
   * Resources
-* **Spanish**
-  * Introduccion
+* **Español**
+  * [Introduccion](https://github.com/jesmith14/DatosProfundos/wiki/Introduccion#Espanol)
   * Principales de Programación
   * Datos Abiertos, Crimen, Corrupción, y Historias con Datos
   * Recursos
