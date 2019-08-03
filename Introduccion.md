@@ -9,7 +9,7 @@ In this workshop, they discussed the importance of data visualization, the power
 
 This github repo provides the open source resources from the workshop in Cali. Here you will find a variety of written resources and slides from the lecture series, coding tutorials for learning the basics of python, and coding tutorials for using the Open Data platform of Cali to create a useful data visualization of homicide rates in the city.
 
-This repo will be updated regularly, with new resources added as more resources are created. If you are interested in contributing more resources (especially if you have any in Spanish) - please submit a pull request and follow the instructions in the CONTRIBUTING.MD document!
+This repo will be updated regularly, with new resources added as more resources are created. If you are interested in contributing more resources (especially if you have any in Spanish) - please submit a pull request and follow the instructions in the [Contribution Guidelines](https://github.com/jesmith14/DatosProfundos/blob/master/CONTRIBUTING.md)!
 
 As well, if there are any obvious Spanish errors, please submit fixes, because most of the tutorials were created with Google Translate and there will be quite a few errors!
 
@@ -33,7 +33,7 @@ En este taller, discutieron la importancia de la visualización de datos, el pod
 
 Este repositorio de Github proporciona los recursos de código abierto del taller en Cali. Aquí encontrará una variedad de recursos escritos y diapositivas de la serie de conferencias, tutoriales de codificación para aprender los conceptos básicos de python y tutoriales de codificación para usar la plataforma Open Data de Cali para crear una visualización de datos útil de las tasas de homicidios en la ciudad.
 
-Este repositorio se actualizará periódicamente, con nuevos recursos agregados a medida que se creen más recursos. Si está interesado en contribuir con más recursos (especialmente si tiene alguno en español), envíe una solicitud de extracción y siga las instrucciones en el documento CONTRIBUTING.MD.
+Este repositorio se actualizará periódicamente, con nuevos recursos agregados a medida que se creen más recursos. Si está interesado en contribuir con más recursos (especialmente si tiene alguno en español), envíe una solicitud de extracción y siga las instrucciones en el [documento de contribución](https://github.com/jesmith14/DatosProfundos/blob/master/CONTRIBUTING.md)!
 
 Además, si hay algún error obvio en español, envíe correcciones, porque la mayoría de los tutoriales se crearon con Google Translate y ¡habrá bastantes errores!
 
