@@ -1,7 +1,7 @@
 * **English**
   * [Introduction](https://github.com/jesmith14/DatosProfundos/wiki/Introduccion#English)
   * [Principals of Programming](https://github.com/jesmith14/DatosProfundos/wiki/Programming-Principles)
-  * Open Data, Crime, Corruption, Stories with Data
+  * [Open Data, Crime, Corruption, Stories with Data](https://github.com/jesmith14/DatosProfundos/wiki/Open-Data)
   * Resources
 * **Español**
   * [Introduccion](https://github.com/jesmith14/DatosProfundos/wiki/Introduccion#Español)
