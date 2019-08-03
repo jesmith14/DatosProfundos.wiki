@@ -10,9 +10,9 @@ Durabilidad: los datos no se dañarán si la computadora falla. Por ejemplo, en 
 
 Bases de datos populares son
 
-- MySQL
-- Redis
-- MongoDB (mi favorito personal)
+- [MySQL](https://www.mysql.com/)
+- [Redis](https://redis.io/)
+- [MongoDB](https://www.mongodb.com/) (mi favorito personal)
 
 ***
 
