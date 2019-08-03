@@ -10,9 +10,9 @@ Durability - The data will not be corrupted if the computer crashes. For instanc
 
 Popular Databases are
 
-- MySQL
-- Redis
-- MongoDB (my personal favorite)
+- [MySQL](https://www.mysql.com/)
+- [Redis](https://redis.io/)
+- [MongoDB](https://www.mongodb.com/) (my personal favorite)
 
 ***
 
