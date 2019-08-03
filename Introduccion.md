@@ -15,8 +15,8 @@ As well, if there are any obvious Spanish errors, please submit fixes, because m
 
 If you’d like to connect, reach out! 
 
-[Jess](https://www.linkedin.com/in/jessiejsmith/)
-[Wesley](https://www.linkedin.com/in/wesleyfsmith/)
+- [Jess](https://www.linkedin.com/in/jessiejsmith/)
+- [Wesley](https://www.linkedin.com/in/wesleyfsmith/)
 
 
 ***
@@ -39,5 +39,5 @@ Además, si hay algún error obvio en español, envíe correcciones, porque la m
 
 Si desea conectarse, ¡comuníquese!
 
-[Jess](https://www.linkedin.com/in/jessiejsmith/)
-[Wesley](https://www.linkedin.com/in/wesleyfsmith/)
+- [Jess](https://www.linkedin.com/in/jessiejsmith/)
+- [Wesley](https://www.linkedin.com/in/wesleyfsmith/)
