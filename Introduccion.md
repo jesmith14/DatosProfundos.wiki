@@ -1,5 +1,5 @@
 # <a href='English'>English</a>
-[Español](https://github.com/jesmith14/DatosProfundos/wiki/introduccion#Espanol)
+[Español](https://github.com/jesmith14/DatosProfundos/wiki/Introduccion#Espanol)
 
 The creators of DatosProfundos are Jess and Wesley Smith, a brother and sister who code together. Jess spent a few months living in Cali, Colombia and got involved in projects for the Town Hall that used Data Science to create a social impact. After getting introduced to the Open Data platform in Cali, Jess realized the potential of open data and the positive impact that it could have on the city of Cali.
 
@@ -23,7 +23,7 @@ If you’d like to connect, reach out!
 
 
 # <a href='Espanol'>Introduccion</a> 
-[English](https://github.com/jesmith14/DatosProfundos/wiki/introduccion#English)
+[English](https://github.com/jesmith14/DatosProfundos/wiki/Introduccion#English)
 
 Los creadores de DatosProfundos son Jess y Wesley Smith, una hermana y un hermano que programan juntos. Jess pasó unos meses viviendo en Cali, Colombia, y se involucró en proyectos para el Ayuntamiento que utilizaron Data Science para crear un impacto social. Después de ser presentado a la plataforma Open Data en Cali, Jess se dio cuenta del potencial de los datos abiertos y el impacto positivo que podría tener en la ciudad de Cali.
 
