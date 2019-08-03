@@ -4,7 +4,7 @@
   * [Open Data, Crime, Corruption, Stories with Data](https://github.com/jesmith14/DatosProfundos/wiki/Open-Data)
   * [Resources](https://github.com/jesmith14/DatosProfundos/wiki/Resources)
 * **Español**
-  * [Introduccion](https://github.com/jesmith14/DatosProfundos/wiki/Introduccion#Español)
+  * [Introducción](https://github.com/jesmith14/DatosProfundos/wiki/Introduccion#Español)
   * [Principios de Programación](https://github.com/jesmith14/DatosProfundos/wiki/Principios-de-Programmación)
   * [Datos Abiertos, Crimen, Corrupción, y Historias con Datos](https://github.com/jesmith14/DatosProfundos/wiki/Datos-Abiertos)
   * [Recursos](https://github.com/jesmith14/DatosProfundos/wiki/Recursos)
