@@ -51,3 +51,8 @@ Ayuda:
 * Hay soluciones, pero trata sin los soluciones primero si puedes.
 
 ¡Buena suerte!
+
+
+***
+
+![](https://media.giphy.com/media/fSRR6jTOJggap5KGS9/giphy.gif)
