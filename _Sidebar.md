@@ -8,7 +8,7 @@
   * [Principios de Programación](https://github.com/jesmith14/DatosProfundos/wiki/Principios-de-Programaci%C3%B3n)
   * [Datos Abiertos, Crimen, Corrupción, y Historias con Datos](https://github.com/jesmith14/DatosProfundos/wiki/Datos-Abiertos)
   * [Recursos](https://github.com/jesmith14/DatosProfundos/wiki/Recursos)
-* **Tutorial**
+* **Python Tutorial**
   * [Easy || Fácil](https://github.com/jesmith14/DatosProfundos/wiki/Taller-de-Python---F%C3%A1cil)
   * [Medium || Medio](https://github.com/jesmith14/DatosProfundos/wiki/Camino-Medio)
   * [Hard || Difícil](https://github.com/jesmith14/DatosProfundos/wiki/Taller-de-Python---Camino-Dif%C3%ADcil)
